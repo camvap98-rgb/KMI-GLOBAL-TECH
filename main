@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KMI Global Tech | Soluciones Digitales</title>
+    <style>
+        /* Variables de color y fuentes */
+        :root {
+            --black: #050505;
+            --space-grey: #17181c;
+            --neon-blue: #00f0ff;
+            --neon-glow: 0 0 15px rgba(0, 240, 255, 0.6), 0 0 30px rgba(0, 240, 255, 0.4);
+            --text-light: #e0e6ed;
+            --text-muted: #8a94a5;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        body {
+            background-color: var(--black);
+            color: var(--text-light);
+            line-height: 1.6;
+        }
+
+        /* 1) INICIO / HERO SECTION */
+        .hero {
+            background: linear-gradient(180deg, var(--black) 0%, var(--space-grey) 100%);
+            min-height: 80vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 2rem;
+            border-bottom: 1px solid rgba(0, 240, 255, 0.2);
+        }
+
+        .hero h2 {
+            font-size: 1rem;
+            color: var(--neon-blue);
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            margin-bottom: 1rem;
+        }
+
+        .hero h1 {
+            font-size: 4rem;
+            font-weight: 800;
+            margin-bottom: 1.5rem;
+            background: -webkit-linear-gradient(45deg, #fff, var(--neon-blue));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-shadow: 0 0 40px rgba(0, 240, 255, 0.3);
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            color: var(--text-muted);
+            max-width: 600px;
+            margin-bottom: 2.5rem;
+        }
+
+        /* 2) NUESTROS SERVICIOS VISUALES */
+        .services {
+            padding: 5rem 2rem;
+            background-color: var(--space-grey);
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 3rem;
+            color: #fff;
+        }
+
+        .section-title span {
+            color: var(--neon-blue);
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .service-card {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            border-radius: 12px;
+            padding: 2rem;
+            text-align: center;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+            border-color: var(--neon-blue);
+            box-shadow: var(--neon-glow);
+        }
+
+        /* Imágenes de referencia (Placeholders estructurados) */
+        .service-img {
+            width: 100%;
+            height: 180px;
+            background-color: #22252a;
+            border-radius: 8px;
+            margin-bottom: 1.5rem;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 3rem;
+            color: var(--neon-blue);
+            border: 1px dashed rgba(0, 240, 255, 0.3);
+        }
+
+        .service-card h3 {
+            font-size: 1.3rem;
+            margin-bottom: 1rem;
+            color: #fff;
+        }
+
+        .service-card p {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+
+        /* 3) UBICACIÓN */
+        .location {
+            padding: 4rem 2rem;
+            background-color: var(--black);
+            text-align: center;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .location-box {
+            display: inline-block;
+            background: rgba(0, 240, 255, 0.05);
+            border: 1px solid var(--neon-blue);
+            padding: 2rem 3rem;
+            border-radius: 50px;
+            box-shadow: 0 0 20px rgba(0, 240, 255, 0.1);
+        }
+
+        .location-box p {
+            font-size: 1.2rem;
+            color: #fff;
+            letter-spacing: 1px;
+        }
+
+        /* 4) ZONA DE TESTIMONIOS */
+        .testimonials {
+            padding: 5rem 2rem;
+            background-color: var(--space-grey);
+        }
+
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .testimonial-card {
+            background: rgba(0,0,0,0.5);
+            padding: 2rem;
+            border-radius: 12px;
+            border-left: 4px solid var(--neon-blue);
+            position: relative;
+        }
+
+        .testimonial-text {
+            font-style: italic;
+            color: var(--text-light);
+            margin-bottom: 1.5rem;
+        }
+
+        .testimonial-author {
+            color: var(--neon-blue);
+            font-weight: bold;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+        }
+
+        /* 5) BOTÓN DE ACCIÓN (CTA) */
+        .cta-section {
+            padding: 6rem 2rem;
+            background: linear-gradient(0deg, var(--black) 0%, var(--space-grey) 100%);
+            text-align: center;
+        }
+
+        .neon-button {
+            display: inline-block;
+            text-decoration: none;
+            color: var(--black);
+            background-color: var(--neon-blue);
+            padding: 1rem 3rem;
+            font-size: 1.2rem;
+            font-weight: bold;
+            border-radius: 50px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            transition: all 0.3s ease;
+            box-shadow: var(--neon-glow);
+        }
+
+        .neon-button:hover {
+            background-color: #fff;
+            box-shadow: 0 0 20px #fff, 0 0 40px var(--neon-blue);
+            transform: scale(1.05);
+        }
+
+        /* 6) FOOTER */
+        footer {
+            background-color: var(--black);
+            padding: 2rem;
+            text-align: center;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+
+        /* Responsividad para móviles */
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.5rem; }
+            .location-box { padding: 1.5rem; border-radius: 20px; }
+            .location-box p { font-size: 1rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 1) INICIO / HERO -->
+    <header class="hero">
+        <h2>KMI Global Tech</h2>
+        <h1>Soluciones Rápidas, Tecnología del Futuro</h1>
+        <p>Potenciamos tu productividad con servicios digitales eficientes, ultra rápidos y con los más altos estándares de calidad corporativa.</p>
+        <a href="#services" class="neon-button" style="background: transparent; color: var(--neon-blue); border: 2px solid var(--neon-blue); box-shadow: none;">Ver Servicios</a>
+    </header>
+
+    <!-- 2) NUESTROS SERVICIOS VISUALES -->
+    <section id="services" class="services">
+        <h2 class="section-title">Nuestros <span>Servicios</span></h2>
+        <div class="services-grid">
+            
+            <div class="service-card">
+                <div class="service-img">🌐</div>
+                <h3>Navegación a Internet (Cíber)</h3>
+                <p>Equipos de última generación con conexión de alta velocidad. Entorno cómodo, seguro y profesional para que realices tus tareas sin interrupciones.</p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-img">🖨️</div>
+                <h3>Impresiones y Copias Nítidas</h3>
+                <p>Documentos perfectos en blanco y negro o a todo color. Resolución insuperable para trabajos estudiantiles, corporativos y presentaciones.</p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-img">📄</div>
+                <h3>Digitalización de Documentos</h3>
+                <p>Escaneo rápido y de alta precisión. Respalda tu información física en la nube o en medios de almacenamiento con la mejor resolución.</p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-img">🪪</div>
+                <h3>Elaboración de Carnets en PVC</h3>
+                <p>Identificación corporativa de alta durabilidad. Acabado premium, resistente al desgaste y con un diseño impecable para tu empresa o institución.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- 4) ZONA DE TESTIMONIOS -->
+    <section class="testimonials">
+        <h2 class="section-title">Lo que dicen nuestros <span>Clientes</span></h2>
+        <div class="testimonials-grid">
+            <div class="testimonial-card">
+                <p class="testimonial-text">"La velocidad del internet es increíble, pude terminar mi proyecto a tiempo. Además, me entregaron mis carnets el mismo día con una calidad insuperable. Totalmente recomendados."</p>
+                <p class="testimonial-author">— Carlos Mendoza</p>
+            </div>
+            <div class="testimonial-card">
+                <p class="testimonial-text">"El mejor servicio de digitalización e impresiones de la ciudad. La nitidez de las copias es profesional y la atención es sumamente rápida."</p>
+                <p class="testimonial-author">— Valeria Rojas</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3) UBICACIÓN -->
+    <section class="location">
+        <div class="location-box">
+            <p>📍 Calle Principal Joaquín del Tigre, Municipio Maturín, Estado Monagas</p>
+        </div>
+    </section>
+
+    <!-- 5) BOTÓN DE ACCIÓN -->
+    <section class="cta-section">
+        <h2 style="font-size: 2rem; margin-bottom: 2rem; color: #fff;">¿Listo para trabajar con nosotros?</h2>
+        <a href="https://wa.me" target="_blank" class="neon-button">Contactar por WhatsApp</a>
+    </section>
+
+    <!-- 6) FOOTER -->
+    <footer>
+        <p>© Todos los derechos reservados. KMI Global Group, F.P.</p>
+    </footer>
+
+</body>
+</html>
